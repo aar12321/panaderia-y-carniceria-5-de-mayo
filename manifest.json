@@ -1,0 +1,37 @@
+{
+  "business": "Panaderia y Carniceria 5 de Mayo",
+  "vertical": "bakery",
+  "category": "Panaderia / carniceria",
+  "city": "Portland OR",
+  "slug": "panaderia-y-carniceria-5-de-mayo",
+  "art_direction": "Cream + espresso cafe bakery; soft literary serif",
+  "theme_key": "cream-espresso",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#1F1410",
+    "paper": "#FFF9F0",
+    "accent": "#8B4513",
+    "secondary": "#E07A5F"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(503) 477-4048",
+    "address": "1134 SE 82nd Ave B, Portland OR 97216",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
